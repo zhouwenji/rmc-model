@@ -4,7 +4,7 @@ A selection of peer-reviewed studies and research initiatives utilizing the RMC 
 
 ## Publications
 
-- Zanfeng Wang, Wenji Zhou*, Hongtao Ren, Haiping Sun, Boshu Li, Lin Zhang, Feng Song, Xi Lu; **['Geopolitically Driven Resource Stranding and Carbon Emissions from Global Oil and Gas Supply'] (https://doi.org/10.1021/acs.est.6c02396)**. _Environ. Sci. Technol._ 2026; 60 (42): 29981–29991. 
+- Zanfeng Wang, Wenji Zhou*, Hongtao Ren, Haiping Sun, Boshu Li, Lin Zhang, Feng Song, Xi Lu; **['Geopolitically Driven Resource Stranding and Carbon Emissions from Global Oil and Gas Supply'] (https://doi.org/10.1021/acs.est.6c02396)**. _Environ. Sci. Technol._ 60 (42): 29981–29991 (2026). <br><br>
 - Shouchen Shi, Zuhang Zhang, Wenji Zhou*, Hui Gao, Hongtao Ren. **[Reducing carbon footprints in China's steel industry through sector-coupled energy system modeling and regionally differentiated hydrogen strategies.']** Applied Energy, 426, Part C, (2026)<br><br>
 - Shiyu Li, Zanfeng Wang, Wenji Zhou*, Anlan Lin, Hongtao Ren*. **['Provincial employment effects of coal mine retirement in China's carbon-neutral transition.'](https://doi.org/10.1016/j.enpol.2025.115038)** _Energy Policy_, 210, 115038 (2026).<br><br>
 - Wenji Zhou, Hongtao Ren*, Xiao-Bing Zhang, Shuai Shao*. **['Assessing uncertain technological progress in the decarbonization pathway of China's hydrogen energy system.'](https://doi.org/10.1016/j.eneco.2024.108135)** _Energy Economics_, 141, 108135 (2025).<br><br>
